@@ -13,7 +13,7 @@
 
 class UnaryOperation : public Operation {
 public:
-    virtual std::size_t prcdn() const override { return 7; }
+    virtual std::size_t prcdn() const override { return 5; }
     virtual std::size_t arity() const override { return 1; }
     virtual std::size_t assoc() const override { return 0; }
 
