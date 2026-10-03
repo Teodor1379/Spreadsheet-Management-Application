@@ -25,11 +25,6 @@ public:
 
 
 public:
-    virtual bool shortCircuit(const Value&, Value&) const { return false; }
-
-
-
-public:
     virtual Value apply(const Value&                ) const = 0;
     virtual Value apply(const Value&, const Value&  ) const = 0;
 };
