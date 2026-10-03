@@ -10,6 +10,6 @@ Value UnaryOperation::apply(const Value& ths) const {
     return this->compute(ths.value);
 }
 
-Value UnaryOperation::apply(const Value& lhs, const Value& rhs) const {
+Value UnaryOperation::apply(const Value&, const Value&) const {
     throw std::logic_error("Invalid Application of Unary Operation!");
 }
