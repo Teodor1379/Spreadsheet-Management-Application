@@ -154,6 +154,8 @@ void SegmentTree::insertColumn(ColumnTree& tree, std::size_t a, std::size_t b, c
     SegmentTree::insertColNode(tree.root, 1, tree.size, a, b, owner);
 }
 
+
+
 void SegmentTree::queryColumn(const ColumnTree& tree, std::size_t col, std::vector<std::pair<std::size_t, std::size_t>>& result) {
     if (col > tree.size) {
         return;

@@ -57,7 +57,7 @@ private:
     };
 
     struct ColumnTree {
-        ColNode* root;
+        ColNode*    root;
         std::size_t size;
     };
 
@@ -78,7 +78,11 @@ private:
 
 private:
     static void insertColumn(ColumnTree&, std::size_t, std::size_t, const std::pair<std::size_t, std::size_t>&);
-    static void queryColumn (const ColumnTree&, std::size_t, std::vector<std::pair<std::size_t, std::size_t>>&);
+
+
+
+private:
+    static void queryColumn(const ColumnTree&, std::size_t, std::vector<std::pair<std::size_t, std::size_t>>&);
 
 
 
@@ -96,7 +100,7 @@ private:
 
 private:
     static bool empty(const RowNode* node) { return node->tree.root == nullptr && node->l == nullptr && node->r == nullptr; }
-    static bool empty(const ColNode* node) { return node->owners.empty() && node->l == nullptr && node->r == nullptr; }
+    static bool empty(const ColNode* node) { return node->owners.empty()       && node->l == nullptr && node->r == nullptr; }
 
 
 
