@@ -9,8 +9,6 @@ Value AggregateFunction::apply(const std::vector<Value>&) const {
     throw std::logic_error("Invalid Value Application of Aggregate Function!");
 }
 
-
-
 Value AggregateFunction::applyArea(const Table& table, const Area& area) const {
     std::vector<Value> values;
 
